@@ -1,6 +1,6 @@
 # k-embedded-flash
 
-K1143 · 闪存分页写入 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1143 · 闪存分页写入 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 NOR 闪存分页写入模型，强制写前页已擦除且长度对齐写字粒度，断电模拟时仅完整提交记录可读。
 
@@ -11,7 +11,7 @@ NOR 闪存分页写入模型，强制写前页已擦除且长度对齐写字粒�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_flash;`：
 
 ```sh
-k add kense-labs/k-embedded-flash --version "^0.1.0"
+k add kense-labs/k-embedded-flash --version "^0.1.1"
 k lock
 k audit
 ```
