@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_flash_core;
 
 import std;
 

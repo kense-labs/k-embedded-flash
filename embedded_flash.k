@@ -1,7 +1,7 @@
 namespace embedded_flash;
 
 import std;
-import .internal.core;
+import .internal.embedded_flash_core;
 
 struct FlashBank {
     pages:     i64    = 4,
@@ -25,7 +25,7 @@ fn flash_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn write_page(f: FlashBank&, page: i64, bytes: i64, power_fail: bool) -> WriteStatus {
-    if page < 0 || page >= f.pages || !core::aligned_write(bytes, f.word_size, f.page_size) {
+    if page < 0 || page >= f.pages || !embedded_flash_core::aligned_write(bytes, f.word_size, f.page_size) {
         return WriteStatus { ok: false, rc: 1, committed_bytes: 0 };
     }
     if f.erased[page] == 0 {
