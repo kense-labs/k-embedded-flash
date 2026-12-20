@@ -1,6 +1,6 @@
 package {
     name = "embedded_flash"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1143 K 闪存分页写入 (系统互操作 / 嵌入式系统)"

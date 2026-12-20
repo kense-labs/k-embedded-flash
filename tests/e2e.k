@@ -12,5 +12,8 @@ fn main() {
 
     let pf = embedded_flash::write_page(f, 1, 16, true);
     assert(!pf.ok && pf.rc == 3 && f.committed[1] == 0);
+    assert(embedded_flash::flash_diagnostic(99) == "power loss aborted flash write; page uncommitted");
+    let e1 = embedded_flash::write_page(f, -1, 16, false);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
